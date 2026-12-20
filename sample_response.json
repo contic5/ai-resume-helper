@@ -1,0 +1,54 @@
+{
+    "resume_sections": [
+        {
+            "name": "Headline and Summary",
+            "strength": 6,
+            "feedback": "Your summary connects your technical background to business analysis, but the headline currently reads like a current job title rather than a target role. Lead with “Data Analyst” or “Technical Data Analyst” and highlight workflow automation, Python, Excel, SQL, and communicating findings. Avoid implying Power BI or API experience unless you can substantiate it.",
+            "improved_version": "CHRISTOPHER CONTI\nData Analyst | Python, SQL, Excel | Workflow Automation\n\nData-focused analyst with an M.S. in Computer Science and experience analyzing operational data and automating manual workflows. Uses Python, SQL, and Excel to organize data, identify patterns, and present useful information to stakeholders. Experienced translating user needs into practical technical solutions and explaining technical concepts to diverse audiences."
+        },
+        {
+            "name": "Spectrum Works Experience",
+            "strength": 7,
+            "feedback": "This is your strongest match: the order-sheet system and shipping-data analysis support the employer’s emphasis on automating manual processes. Clarify what the system did, which tools you used, and how you measured the improvement if you can. Your teaching and student-support bullets demonstrate communication, but give the most space to analytical and technical work.",
+            "improved_version": "SPECTRUM WORKS — Secaucus, NJ\nSoftware Engineering and Computer Job Coach | 2021–Present\n• Developed a system to generate order sheets and organize batch sheets for 1,000+ orders, reducing manual preparation work and improving operational readiness.\n• Used Python and Excel to analyze daily shipping data, organize operational records, and identify patterns relevant to process improvement.\n• Taught HTML, CSS, and JavaScript to approximately 10 students per semester, adapting technical instruction to individual goals and learning needs.\n• Collaborated with job coaches to help approximately 30 students per semester complete disability goal plans."
+        },
+        {
+            "name": "Graduate Assistant Experience",
+            "strength": 4,
+            "feedback": "This role supports your technical foundation and ability to explain complex topics, though it is less directly relevant to data operations. Keep it concise and emphasize analytical problem-solving and communication.",
+            "improved_version": "MONTCLAIR STATE UNIVERSITY, COMPUTER SCIENCE DEPARTMENT — Montclair, NJ\nGraduate Assistant | 2018–2020\n• Reviewed Java code for two course sections per semester and gave students actionable feedback on coding practices.\n• Graded coursework for approximately 50 students per semester and tutored students in data structures, search algorithms, discrete mathematics, and computer science fundamentals."
+        },
+        {
+            "name": "Projects",
+            "strength": 5,
+            "feedback": "The projects show SQL, data comparison, and requirements gathering, but the descriptions would benefit from concrete details such as data sources, dataset size, validation, and outputs. The listed dates extend into the future relative to the current date; confirm them and label unfinished work as “In Progress.” The job requires Power BI and REST APIs/JSON, which are not demonstrated here. Add a project using these tools only if you have actually completed one.",
+            "improved_version": "DNA SNP CALCULATOR | SQL, PHP | [Confirm dates and completion status]\n• Used SQL joins, calculations, and aggregations to compare datasets and generate match results for an interactive website.\n• Gathered stakeholder requests and translated data questions into project requirements; presented results in a format users could review.\n\nCAREERONESTOP VS. NJ EXPENSES | Excel, TypeScript, JavaScript, Python | [Confirm dates and completion status]\n• Built a cost-analysis tool comparing New Jersey median wages with monthly and annual apartment costs.\n• Calculated affordability thresholds and presented comparisons in charts to make results easier to interpret."
+        },
+        {
+            "name": "Education",
+            "strength": 7,
+            "feedback": "Your M.S. and B.S. meet and exceed the degree requirement. Make the degree dates and formatting easy to scan. Since both degrees are from the same university, you can list them together.",
+            "improved_version": "MONTCLAIR STATE UNIVERSITY — Montclair, NJ\nM.S., Computer Science | 2021\nB.S., Computer Science, magna cum laude; Minor in Mathematics | 2019"
+        },
+        {
+            "name": "Technical Skills",
+            "strength": 4,
+            "feedback": "The skills section includes useful tools, but it is organized around software development rather than the role’s data-analysis needs. Put Python, SQL, and Excel first, and clarify which SQL platforms and Excel functions you have used. Power BI, pandas, REST APIs, and JSON are prominent requirements but are not listed; do not add them unless you have relevant experience. Consider learning and documenting these skills because they may be used as screening criteria.",
+            "improved_version": "Data Analysis: Python, SQL Server, MySQL\nMicrosoft Excel: Workbook consolidation, data aggregation, PivotCharts, XLOOKUP, INDEX\nProgramming and Web: JavaScript, TypeScript, PHP, HTML, CSS\nOther Technologies: React, Node.js, ASP.NET, C#, Java, Databricks\n[Add Power BI, pandas, REST APIs, JSON, or VBA only if you can discuss practical experience with them.]"
+        },
+        {
+            "name": "Other Work Experience",
+            "strength": 5,
+            "feedback": "Your long-term teaching and mentoring experience is valuable evidence of communication, adaptability, and leadership—traits relevant to explaining technical information to nontechnical stakeholders. Keep this section brief so it does not crowd out your data-related experience.",
+            "improved_version": "MASTER CHO’S TAEKWONDO — Cedar Grove, NJ\nMartial Arts Instructor, 4th-Degree Black Belt | 2011–Present\n• Teach classes of up to eight students, adapting instruction to varied needs and abilities, including those of students with developmental disabilities.\n• Mentor newer instructors and provide constructive feedback on teaching practices."
+        },
+        {
+            "name": "Contact Information",
+            "strength": 6,
+            "feedback": "The contact details are clear. Remove the current-role wording from the top line and use a target-role headline instead. Check that your LinkedIn and GitHub profiles are current and support the technical claims on the resume.",
+            "improved_version": "Christopher Conti | Data Analyst\nLittle Falls, NJ | 973-396-7432 | cjc2818cjc@gmail.com\nLinkedIn: https://www.linkedin.com/in/christopher-joseph-conti | GitHub: https://github.com/contic5"
+        }
+    ],
+    "strength": 5,
+    "feedback": "You have a relevant computer science degree, Python/SQL/Excel experience, an example of operational workflow automation, and evidence that you can communicate technical information. These are meaningful strengths for the role. The main concern is that the posting explicitly requires Power BI and at least one year each with REST APIs and JSON; none appear in your resume. It also requests three years of data analysis and Python data-cleaning experience, which your resume does not yet clearly establish (for example, pandas or specific data-cleaning work). Make your dates, tools, data sources, and outcomes more precise, and describe the analytical work at Spectrum Works as clearly as possible. If you have genuine experience with Power BI, APIs, JSON, or pandas, add specific examples. Otherwise, these gaps may prevent you from passing initial screening."
+}

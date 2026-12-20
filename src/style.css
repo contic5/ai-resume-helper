@@ -10,14 +10,19 @@ body
 {
     background-color: rgb(75, 24, 24);
 }
-#exercise_description
-{
-    max-width: 500px;
-    margin-bottom: 10px;
-}
 #results
 {
     min-height: 300px;
     max-width: 500px;
     margin-bottom: 10px;
+}
+#setup_div
+{
+    min-width: 100% !important;
+    background-color: pink;
+}
+#setup_div div
+{
+    min-width: 50%;
+    padding: 10px;
 }
