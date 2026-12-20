@@ -2,34 +2,46 @@
 import { z } from "zod";
 import { ResumeAdvice } from "./zod_objects";
 
+const svg_text=`<svg class="accordion-icon" xmlns="www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>`;
 function handle_response(response:any)
 {
-  let results=document.getElementById("results") as HTMLElement;
-  results.innerHTML="";
+  let results_div=document.getElementById("results") as HTMLElement;
+  results_div.innerHTML="";
 
   let strength_h3=document.createElement("h3");
-  results.appendChild(strength_h3);
+  results_div.appendChild(strength_h3);
   strength_h3.innerHTML=`Resume Strength: ${response.strength}/10`;
   
   let feedback_p=document.createElement("p");
-  results.appendChild(feedback_p);
+  results_div.appendChild(feedback_p);
   feedback_p.innerHTML=response.feedback;
 
+  let accordion_div=document.createElement("div");
+  results_div.appendChild(accordion_div);
+  accordion_div.classList.add("accordion");
+
+  let section_number=1;
   for(let resume_section of response.resume_sections)
   {
-    let resume_section_div=document.createElement("div");
-    results.appendChild(resume_section_div);
+    let accordion_item=document.createElement("details");
+    accordion_div.appendChild(accordion_item);
+    accordion_item.classList.add("accordion-item");
 
-    let section_h3=document.createElement("h3");
-    resume_section_div.appendChild(section_h3);
-    section_h3.innerHTML=resume_section.name;
+    let accordion_header=document.createElement("summary");
+    accordion_item.appendChild(accordion_header);
+    accordion_header.classList.add("accordion-header");
+    accordion_header.innerHTML=resume_section.name+svg_text;
+
+    let accordion_body=document.createElement("div");
+    accordion_item.appendChild(accordion_body);
+    accordion_body.classList.add("accordion-body");
 
     let section_strength_h4=document.createElement("h4");
-    resume_section_div.appendChild(section_strength_h4);
+    accordion_body.appendChild(section_strength_h4);
     section_strength_h4.innerHTML=`Strength ${resume_section.strength}/10`;
   
     let attributes_div=document.createElement("div");
-    resume_section_div.appendChild(attributes_div);
+    accordion_body.appendChild(attributes_div);
     attributes_div.classList.add("attributes_div");
     attributes_div.classList.add("row");
 
@@ -71,6 +83,8 @@ function handle_response(response:any)
     let improved_version_p=document.createElement("p");
     improved_version_div.appendChild(improved_version_p);
     improved_version_p.innerHTML=resume_section.improved_version;
+    
+    section_number+=1;
   }
 }
 async function askOpenAI(prompt:string) 
