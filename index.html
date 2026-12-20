@@ -12,12 +12,12 @@
   <main>
   <h1>AI Resume Helper</h1>
   <h2>Setup</h2>
-  <div class="d-flex" id="setup_div">
-  <div>
+  <div class="row" id="setup_div">
+  <div class="col">
   <label for="resume">Resume</label>
   <textarea id="resume" class="form-control" rows="8"></textarea>
   </div>
-  <div>
+  <div class="col">
   <label for="target_job_description">Job Description</label>
   <textarea id="target_job_description" class="form-control" rows="8"></textarea>
   </div>
@@ -25,7 +25,7 @@
 
   <button id="submit_button" class="btn">Submit</button>
   <h2>Results</h2>
-  
+  <div id="results"></div>
   </main>
   
   <script type="module" src="/src/main.ts"></script>

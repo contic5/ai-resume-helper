@@ -10,6 +10,7 @@ const ResumeSection=z.object({
   name: z.string().describe("The name of the section"),
   strength:z.number().describe("How strong this section is for the job").min(1).max(10),
   feedback: z.string().describe("Feedback on the resume section"),
+  original_text: z.string().describe("The original text for this resume section"),
   improved_version: z.string().describe("An improved version of the resume section")
 })
 

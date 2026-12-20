@@ -6,6 +6,72 @@ function handle_response(response:any)
 {
   let results=document.getElementById("results") as HTMLElement;
   results.innerHTML="";
+
+  let strength_h3=document.createElement("h3");
+  results.appendChild(strength_h3);
+  strength_h3.innerHTML=`Resume Strength: ${response.strength}/10`;
+  
+  let feedback_p=document.createElement("p");
+  results.appendChild(feedback_p);
+  feedback_p.innerHTML=response.feedback;
+
+  for(let resume_section of response.resume_sections)
+  {
+    let resume_section_div=document.createElement("div");
+    results.appendChild(resume_section_div);
+
+    let section_h3=document.createElement("h3");
+    resume_section_div.appendChild(section_h3);
+    section_h3.innerHTML=resume_section.name;
+
+    let section_strength_h4=document.createElement("h4");
+    resume_section_div.appendChild(section_strength_h4);
+    section_strength_h4.innerHTML=`Strength ${resume_section.strength}/10`;
+  
+    let attributes_div=document.createElement("div");
+    resume_section_div.appendChild(attributes_div);
+    attributes_div.classList.add("attributes_div");
+    attributes_div.classList.add("row");
+
+    //Original Text Div
+    let original_text_div=document.createElement("div");
+    attributes_div.appendChild(original_text_div);
+    original_text_div.classList.add("col");
+
+    let original_text_h4=document.createElement("h4");
+    original_text_div.appendChild(original_text_h4);
+    original_text_h4.innerHTML="Original";
+
+    let original_text_p=document.createElement("p");
+    original_text_div.appendChild(original_text_p);
+    original_text_p.innerHTML=resume_section.original_text;
+  
+    //Feedback Text Div
+    let feedback_div=document.createElement("div");
+    attributes_div.appendChild(feedback_div);
+    feedback_div.classList.add("col");
+
+    let feedback_h4=document.createElement("h4");
+    feedback_div.appendChild(feedback_h4);
+    feedback_h4.innerHTML="Feedback";
+
+    let feedback_p=document.createElement("p");
+    feedback_div.appendChild(feedback_p);
+    feedback_p.innerHTML=resume_section.feedback;
+
+    //Improved Div
+    let improved_version_div=document.createElement("div");
+    attributes_div.appendChild(improved_version_div);
+    improved_version_div.classList.add("col");
+
+    let improved_version_h4=document.createElement("h4");
+    improved_version_div.appendChild(improved_version_h4);
+    improved_version_h4.innerHTML="Improved Version";
+
+    let improved_version_p=document.createElement("p");
+    improved_version_div.appendChild(improved_version_p);
+    improved_version_p.innerHTML=resume_section.improved_version;
+  }
 }
 async function askOpenAI(prompt:string) 
 {
@@ -58,5 +124,8 @@ async function setup()
   const sample_job_description=await sample_job_description_fetch.text();
   (document.getElementById("target_job_description") as HTMLTextAreaElement).value =sample_job_description;
 
+  const sample_response_fetch=await fetch("/sample_response.json");
+  const sample_response=await sample_response_fetch.json();
+  handle_response(sample_response);
 }
 setup();
