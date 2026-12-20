@@ -1,31 +1,11 @@
 
 import { z } from "zod";
-import { WorkoutSegments } from "./zod_objects";
+import { ResumeAdvice } from "./zod_objects";
 
 function handle_response(response:any)
 {
   let results=document.getElementById("results") as HTMLElement;
   results.innerHTML="";
-
-  let workout_h1=document.createElement("h1");
-  results.appendChild(workout_h1);
-  workout_h1.innerHTML=response["name"];
-
-  let difficulty_h2=document.createElement("h1");
-  results.appendChild(difficulty_h2);
-  difficulty_h2.innerHTML=`Difficulty: ${response["difficulty"]}/10`;
-
-  let results_ul=document.createElement("ul");
-  results.appendChild(results_ul);
-  results_ul.classList.add("list-group");
-  results_ul.innerHTML="";
-  for(let segment of response["segments"])
-  {
-    let li=document.createElement("li");
-    results_ul.appendChild(li);
-    li.innerHTML=segment;
-    li.classList.add("list-group-item");
-  }
 }
 async function askOpenAI(prompt:string) 
 {
@@ -36,7 +16,7 @@ async function askOpenAI(prompt:string)
     },
     body: JSON.stringify({
       prompt:prompt,
-      json_format:z.toJSONSchema(WorkoutSegments.strict())
+      json_format:z.toJSONSchema(ResumeAdvice.strict())
     }),
   });
 
@@ -48,10 +28,17 @@ async function askOpenAI(prompt:string)
 }
 export function handle_submit()
 {
-  let exercise_description_element=document.getElementById("exercise_description") as HTMLInputElement;
-  exercise_description=exercise_description_element.innerHTML;
-  let prompt=`Divide this exercise into parts. 
-  ${exercise_description}`;
+  const resume_element=document.getElementById("resume") as HTMLTextAreaElement;
+  const resume=resume_element.value;
+
+  const target_job_description_element=document.getElementById("target_job_description") as HTMLTextAreaElement;
+  const target_job_description=target_job_description_element.value;
+
+  let prompt=`
+  Provide feedback on my resume for this job
+  My Resume: ${resume}
+  Target Job Description: ${target_job_description}
+  `;
 
   //Clean left text of prompt
   prompt=prompt.split(/\r?\n/)
@@ -61,13 +48,15 @@ export function handle_submit()
   console.log(prompt);
   askOpenAI(prompt);
 }
-function setup()
+async function setup()
 {
-  let exercise_description_element=document.getElementById("exercise_description") as HTMLInputElement;
-  exercise_description_element.innerHTML=exercise_description;
+  const resume_fetch=await fetch("/my_resume.txt");
+  const resume=await resume_fetch.text();
+  (document.getElementById("resume") as HTMLTextAreaElement).value =resume;
+
+  const sample_job_description_fetch=await fetch("/sample_job_description.txt");
+  const sample_job_description=await sample_job_description_fetch.text();
+  (document.getElementById("target_job_description") as HTMLTextAreaElement).value =sample_job_description;
+
 }
-let exercise_description=`30 Pushups
-30 Situps
-30 Legups
-30 Squats`;
 setup();

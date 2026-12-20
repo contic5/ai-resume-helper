@@ -1,7 +1,6 @@
-Workout Playlist Agent
-Give AI workout string
-AI calculates workout segments
-AI takes workout segments
-AI returns difficulty and speed
-AI takes difficulty, speed and segment durations
-AI returns music recommendations.
+Add job description and resume as raw text input.
+
+Use AI to split raw resume text into sections.
+Have the AI review each section and provide advice for each section. Give a score for each section.
+
+Place the original and modified versions side to side.

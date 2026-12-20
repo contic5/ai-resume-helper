@@ -1,0 +1,40 @@
+Job description
+Data Analyst
+Company:
+PRODIRECT Dental Lab is known for providing our dentists with the resources and experience of a national dental lab with the personalized service of local boutique labs. We are a global organization with over 35 years of experience in providing world class service and products to our customers.
+Our Mission Statement: To promote prosperity in the lives of both doctors and patients of present and future generations by pushing industry boundaries and upholding our customer driven commitment to excellence.
+Position Highlights:
+We are rapidly expanding our US team and are seeking a dedicated, enthusiastic, and self-motivated Technical Data Analyst to join our Project Management department. Are you passionate about architecting automated data pipelines and transforming manual workflows into efficient, scalable systems?
+As a key Technical Data Analyst in Project Management, you’ll have the opportunity to bridge the gap between technical infrastructure and business intelligence. Join us to make a meaningful impact by providing top-notch technical knowledge and experience to our organization.
+Key Responsibilities:
+Design and maintain robust data processing pipelines to ensure accurate ingestion from various sources
+Lead the transformation of manual processes into automated, scalable workflows using scripting (e.g., Python) or low-code automation tools
+Develop, deploy, and maintain complex Power BI dashboards that provide actionable insights and real-time visibility into business performance
+Architect and manage API integrations to ingest raw data from third-party vendors and internal systems directly into our BI tools
+Partner with the IT department to design and implement AI-leveraged pipelines, specifically for document processing and advanced data enrichment
+Oversee data modeling efforts to ensure consistency across the organization
+Create and maintain clear documentation for data architectures and workflow logic to ensure system scalability and knowledge transfer
+Qualifications:
+Bachelor’s degree in Information Systems, Data Analytics, or a related field
+1-3 years of experience in data analysis or a junior technical role
+Strong proficiency in Power BI and Excel skills (VBA/Macros is a plus)
+Proficiency in Python (pandas, etc.) for data cleaning and scripting
+Ability to clearly communicate technical constraints to non-tech stakeholders
+Familiarity with REST APIs and JSON data formats
+Comfortable working with ambiguity and proactively researching solutions
+Interest in or basic exposure to AI tools is a plus
+Experience:
+Data Analysis: 3 years minimum (required)
+Power BI: 1 year minimum (required)
+REST APIs & JSON Formats: 1 year minimum each (required)
+Benefits:
+401(k) + 3% corporate match
+Dental/Health/Vision insurance
+Vacation and Holidays
+Referral program
+Career advancement opportunities
+Paid Time Off (PTO)
+Office Based:
+ProDirect Dental Laboratory
+160 Chubb Ave, Suite 102
+Lyndhurst, NJ 07071

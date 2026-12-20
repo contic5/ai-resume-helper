@@ -1,0 +1,50 @@
+CHRISTOPHER CONTI
+Software Engineering and Computer Job Coach
+Little Falls, NJ 07424 | 973-396-7432
+cjc2818cjc@gmail.com | https://www.linkedin.com/in/christopher-joseph-conti | https://github.com/contic5
+
+Data-focused analyst with an M.S. in Computer Science and hands-on experience using Excel, Python, SQL, and JavaScript to analyze operational data, build workflow tools, and present clear findings to stakeholders. Strong interest in applying analytical and reporting skills to business operations.
+TECHNOLOGY WORK EXPERIENCE
+
+SPECTRUM WORKS	Secaucus, NJ
+Software Engineering and Computer Job Coach	2021-Present
+•	Analyzed order preparation workflows and developed a system to generate order sheets and organize batch sheets for 1,000+ orders, reducing manual work and improving operational readiness.
+•	Used Python and Microsoft Excel to analyze daily shipping data, identify operational patterns, and organize records into clear reporting for process improvement.
+•	Taught 10 students per semester HTML, CSS and JavaScript, tailoring lessons to student goals, abilities and needs.
+•	Helped 30 students per semester complete their disability goal plan in collaboration with other job coaches.
+MONTCLAIR STATE COMPUTER SCIENCE DEPARTMENT	Montclair, NJ
+Graduate Assistant	2018-2020
+•	Reviewed student Java code for 2 sections per semester and provided feedback to improve job-readiness and coding practices.
+•	Graded homework for 50 students per semester and tutored CSIT students on data structures, search algorithms, discrete mathematics, computer science fundamentals, and coding fundamentals.
+
+PROJECTS
+
+DNA SNP CALCULATOR	June 2025-December 2025
+SQL, PHP
+•	Used SQL cross-table calculations and aggregations to compare large datasets, generate match results, and present findings through an interactive website for stakeholder review.
+•	Designed an interactive website for presenting SQL results, making complicated data easy to review. 
+•	Gathered stakeholder requests, clarified user needs, and coordinated meetings to translate complex data questions into actionable project requirements.
+CAREERONESTOP VS NJ EXPENSES	July 2025-August 2026
+EXCEL, TYPESCRIPT, JAVASCRIPT, PYTHON
+•	Built an Excel, TypeScript, JavaScript, and Python cost-analysis tool comparing NJ median wages against monthly and annual apartment costs, calculating affordability thresholds and presenting results in clear charts. 
+
+EDUCATION
+
+MONTCLAIR STATE UNIVERSITY	Montclair, NJ
+Master of Science in Computer Science	2018-2021
+Bachelor of Science in Computer Science- Magna Cum Laude	2015-2019
+Minor in Mathematics	2015-2019
+
+TECH STACK
+
+•	Front End Development: JavaScript, TypeScript, React, HTML, PHP, CSS
+•	Back End Development: Python, Node.js, ASP.NET, C#, Java, Databricks
+•	Data Analysis: SQL Server, MySQL, 
+•	Microsoft Excel Skills: Workbook Consolidation, Data Aggregation, Pivot Charts, XLOOKUP, INDEX
+
+OTHER WORK EXPERIENCE
+MASTER CHO’S TALIUM	Cedar Grove, NJ
+Martial Arts Instructor- 4th Degree Black Belt	2011-Present
+•	Mentored newer martial arts instructors and provided constructive feedback on teaching.
+•	Taught up to 8 students per class martial arts curriculum, ensuring students reached Taekwondo rank standards.
+•	Adapted teaching style to student needs and regularly supported students with developmental disabilities.
