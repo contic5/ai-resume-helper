@@ -1,0 +1,23 @@
+main
+{
+    background-color: rgb(224, 119, 119);
+    max-width: 800px;
+    margin: auto;
+    padding: 10px;
+    min-height: 100vh;
+}
+body
+{
+    background-color: rgb(75, 24, 24);
+}
+#exercise_description
+{
+    max-width: 500px;
+    margin-bottom: 10px;
+}
+#results
+{
+    min-height: 300px;
+    max-width: 500px;
+    margin-bottom: 10px;
+}
