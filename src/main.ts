@@ -54,9 +54,23 @@ function handle_response(response:any)
     original_text_div.appendChild(original_text_h4);
     original_text_h4.innerHTML="Original";
 
+    const original_text_parts=resume_section.original_text.split("•");
+
     let original_text_p=document.createElement("p");
     original_text_div.appendChild(original_text_p);
-    original_text_p.innerHTML=resume_section.original_text;
+    original_text_p.innerHTML=original_text_parts[0];
+
+    let original_text_ul=document.createElement("ul");
+    original_text_div.appendChild(original_text_ul);
+    original_text_ul.classList.add("list-group");
+
+    for(let i=1;i<original_text_parts.length;i++)
+    {
+      let original_text_li=document.createElement("li");
+      original_text_ul.appendChild(original_text_li);
+      original_text_li.classList.add("list-group-item");
+      original_text_li.innerHTML=original_text_parts[i];
+    }
   
     //Feedback Text Div
     let feedback_div=document.createElement("div");
@@ -80,10 +94,25 @@ function handle_response(response:any)
     improved_version_div.appendChild(improved_version_h4);
     improved_version_h4.innerHTML="Improved Version";
 
+    const improved_version_parts=resume_section.improved_version.split("•");
+    console.log(improved_version_parts);
+
     let improved_version_p=document.createElement("p");
     improved_version_div.appendChild(improved_version_p);
-    improved_version_p.innerHTML=resume_section.improved_version;
-    
+    improved_version_p.innerHTML=improved_version_parts[0];
+
+    let improved_version_ul=document.createElement("ul");
+    improved_version_div.appendChild(improved_version_ul);
+    improved_version_ul.classList.add("list-group");
+
+    for(let i=1;i<improved_version_parts.length;i++)
+    {
+      let improved_version_li=document.createElement("li");
+      improved_version_ul.appendChild(improved_version_li);
+      improved_version_li.classList.add("list-group-item");
+      improved_version_li.innerHTML=improved_version_parts[i];
+    }
+
     section_number+=1;
   }
 }
