@@ -1,8 +1,36 @@
 
 import { z } from "zod";
 import { ResumeAdvice } from "./zod_objects";
+//import { Document, HeadingLevel, Paragraph, TextRun,Packer } from "docx";
+import { download_data } from "./download_data";
+import HtmlToDocx from "@turbodocx/html-to-docx";
 
 const svg_text=`<svg class="accordion-icon" xmlns="www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>`;
+
+/*function create_section(header_text:string,paragragphs=[])
+{
+  let paragraph_children=[];
+
+  paragraph_children.push(new Paragraph({text:header_text,heading: HeadingLevel.HEADING_1,}),)
+  let section={
+    properties:{},
+    children:paragraph_children
+  }
+  return section;
+}*/
+export async function download_results()
+{
+  /*let document_sections:any[]=[];
+  document_sections.push(create_section("Results"));
+  let results_doc=new Document({sections:document_sections});
+  */
+
+  let results_doc=await HtmlToDocx(document.getElementById("results")!.outerHTML);
+  const blob = results_doc instanceof Blob
+  ? results_doc
+  : new Blob([new Uint8Array(results_doc)]);
+  download_data("TEST.docx", blob);
+}
 function handle_response(response:any)
 {
   let results_div=document.getElementById("results") as HTMLElement;
@@ -130,10 +158,10 @@ async function askOpenAI(prompt:string)
   });
 
   const data = await result.json();
-  const response=data.response;
-  const json_response=JSON.parse(response);
-  console.log(json_response);
-  handle_response(json_response);
+  const unprepared_response=data.response;
+  response=JSON.parse(unprepared_response);
+  console.log(response);
+  handle_response(response);
 }
 export function handle_submit()
 {
@@ -168,7 +196,8 @@ async function setup()
   (document.getElementById("target_job_description") as HTMLTextAreaElement).value =sample_job_description;
 
   const sample_response_fetch=await fetch("/sample_response.json");
-  const sample_response=await sample_response_fetch.json();
-  handle_response(sample_response);
+  response=await sample_response_fetch.json();
+  handle_response(response);
 }
+let response=null;
 setup();
