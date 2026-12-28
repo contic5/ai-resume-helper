@@ -161,10 +161,16 @@ async function askOpenAI(prompt:string)
   const unprepared_response=data.response;
   response=JSON.parse(unprepared_response);
   console.log(response);
+  document.getElementById("loading_element")!.innerHTML="";
   handle_response(response);
 }
 export function handle_submit()
 {
+
+  document.getElementById("loading_element")!.innerHTML=`<div class="spinner-border" role="status">
+  <span class="sr-only"></span>
+  </div>`;
+
   const resume_element=document.getElementById("resume") as HTMLTextAreaElement;
   const resume=resume_element.value;
 
